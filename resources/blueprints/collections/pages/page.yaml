@@ -1,0 +1,38 @@
+title: Home
+tabs:
+  main:
+    display: Main
+    sections:
+      - fields:
+          - handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          - handle: subtitle
+            field:
+              type: text
+              display: Subtitle
+          - import: menu
+          - handle: author
+            field:
+              type: users
+              display: Author
+              default: current
+              localizable: true
+              max_items: 1
+          - handle: hero_image
+            field:
+              container: assets
+              type: assets
+              display: "Hero image"
+  sidebar:
+    display: Sidebar
+    sections:
+      - fields:
+          - handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: "max:200"

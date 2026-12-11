@@ -1,0 +1,8 @@
+title: "Menu list"
+fields:
+  - handle: menu_list_grid_field
+    field:
+      type: grid
+      display: "Menu list grid field"
+      fields:
+        - import: menu_item

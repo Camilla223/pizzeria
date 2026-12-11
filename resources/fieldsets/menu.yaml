@@ -1,0 +1,7 @@
+title: Menu
+fields:
+  - handle: menu_title
+    field:
+      type: text
+      display: "Menu title"
+  - import: menu_list_grid_field

@@ -1,0 +1,28 @@
+<main class="mt-4 p-8 text-lg font-mono shadow-sm rounded-2xl shadow-amber-900 bg-amber-200">
+  <section class=" text-center">
+    <h1 class="text-4xl text-amber-900">{{title}}</h1>
+    <h2 class="text-xl">{{subtitle}}</h2>
+  </section>
+
+  <section class="mt-8">
+    <div class="flex flex-row justify-center content-center mb-4 ">
+      {{ hero_image }}
+      <img src="{{ url }}" alt="{{ alt }}" class="rounded-2xl" />
+      {{ /hero_image }}
+
+    </div>
+
+    <h3 class="font-extrabold text-xl py-4 text-center">{{menu_title}}</h3>
+    <ul>
+      {{menu_list_grid_field}}
+      <li>
+        {{menu_item}}
+        <b>{{menu_item_title}}</b>: <span class="text-amber-600">{{menu_item_ingredients_list}}</span>
+        {{/menu_item}}
+      </li>
+      {{/menu_list_grid_field}}
+
+    </ul>
+
+  </section>
+</main>

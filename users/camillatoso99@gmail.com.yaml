@@ -1,0 +1,8 @@
+name: Camilla
+super: true
+id: 9a7a20c3-5685-43a4-ab5a-799143af1a8d
+password_hash: $2y$12$sB3WrdF/aPlAhTHVYJ7eQOtFzuVuakqn6uv2I9kdwT7Rr59hHI69q
+preferences:
+  collections:
+    pages:
+      view: tree

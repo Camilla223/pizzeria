@@ -1,0 +1,15 @@
+title: "Menu item"
+fields:
+  - handle: menu_item
+    field:
+      type: group
+      display: "Menu items"
+      fields:
+        - handle: menu_item_title
+          field:
+            type: text
+            display: "Menu item: title"
+        - handle: menu_item_ingredients_list
+          field:
+            type: text
+            display: "Menu item: ingredients list"
