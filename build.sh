@@ -46,7 +46,11 @@ rm composer-setup.php
 
 php composer.phar install
 
+# Install Node dependencies
+npm install
 
+# Build frontend assets
+npm run build
 
 # GENERATE APP KEY
 
