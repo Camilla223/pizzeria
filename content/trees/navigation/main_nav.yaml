@@ -2,12 +2,12 @@ tree:
   -
     id: 874d2c5b-930b-4ab8-b11a-843ad31463d6
     title: Home
-    url: 'http://pizzeria.test/'
+    url: 'https://pizzeria-delta-one.vercel.app/'
   -
     id: 30e589af-63f5-44c6-a2c0-b773ece9855b
     title: About
-    url: 'http://pizzeria.test/about'
+    url: 'https://pizzeria-delta-one.vercel.app/about'
   -
     id: 6c66a029-01dc-4a2d-89f4-fe90f8951e33
     title: Contact
-    url: 'http://pizzeria.test/contact'
+    url: 'https://pizzeria-delta-one.vercel.app/contact'
