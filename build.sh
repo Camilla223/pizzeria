@@ -1,30 +1,19 @@
-
-#!/bin/sh
-set -e
-
 # Install PHP dependencies
-dnf clean metadata
-dnf install -y php8.3 php8.3-common php8.3-mbstring php8.3-gd php8.3-bcmath php8.3-xml php8.3-fpm php8.3-intl php8.3-zip
-dnf install -y wget
+php composer.phar install --no-interaction --prefer-dist --optimize-autoloader
 
-# Install Composer
-EXPECTED_CHECKSUM="$(wget -q -O - https://composer.github.io/installer.sig)"
-php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-ACTUAL_CHECKSUM="$(php -r "echo hash_file('sha384', 'composer-setup.php');")"
+# Install Node dependencies
+npm install
 
-if [ "$EXPECTED_CHECKSUM" != "$ACTUAL_CHECKSUM" ]; then
-    echo "ERROR: Invalid Composer installer checksum"
-    rm -f composer-setup.php
+# Build frontend assets
+npm run build
+
+# Verify Vite manifest exists
+if [ ! -f public/build/manifest.json ]; then
+    echo "ERROR: Vite manifest was not generated!"
     exit 1
 fi
 
-php composer-setup.php --quiet
-rm composer-setup.php
-
-# Install dependencies
-php composer.phar install --no-interaction --prefer-dist --optimize-autoloader
-
-# Prepare Statamic
+# Warm Statamic cache
 php please stache:warm -n -q
 
 # Generate static site
